@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 2: Sea Animals - Grammar in Action (صفحة 12)</title>
+    <!-- تحميل مكتبة Tailwind CSS للتصميم العصري المتجاوب -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تحميل خطوط عربية وإنجليزية واضحة ومناسبة للأطفال -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f8fafc;
+            background-image:
+                radial-gradient(at 10% 10%, rgba(186, 230, 253, 0.55) 0px, transparent 50%),
+                radial-gradient(at 90% 15%, rgba(251, 207, 232, 0.45) 0px, transparent 50%),
+                radial-gradient(at 85% 85%, rgba(254, 240, 138, 0.45) 0px, transparent 50%),
+                radial-gradient(at 15% 85%, rgba(167, 243, 208, 0.45) 0px, transparent 50%),
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230284c7' fill-opacity='0.06'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+        .en-text {
+            font-family: 'Fredoka', 'Inter', sans-serif;
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.85); opacity: 0.8; }
+            50% { transform: scale(1.15); opacity: 0.3; }
+            100% { transform: scale(0.85); opacity: 0.8; }
+        }
+        .speaking-ring {
+            animation: pulse-ring 1.5s infinite ease-in-out;
+        }
+        @keyframes float-gentle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-4px); }
+        }
+        .animate-float {
+            animation: float-gentle 4s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: float-gentle 4.5s ease-in-out 1.2s infinite;
+        }
+        .audio-btn {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+        .audio-btn:hover {
+            transform: scale(1.05);
+        }
+        .audio-btn:active {
+            transform: scale(0.95);
+        }
+        .clickable-phrase {
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .clickable-phrase:hover {
+            transform: scale(1.015);
+        }
+        .shake {
+            animation: shake 0.4s ease-in-out;
+        }
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            75% { transform: translateX(5px); }
+        }
+        /* تظليل البطاقة أو الصف أو السطر النشط أثناء قراءة المعلمة */
+        .active-reading-box {
+            background-color: #fef9c3 !important;
+            border-color: #f59e0b !important;
+            box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.35), 0 10px 18px -3px rgba(245, 158, 11, 0.22) !important;
+            transform: scale(1.015);
+            transition: all 0.25s ease;
+            position: relative;
+            z-index: 10;
+        }
+        .active-reading-text {
+            background: linear-gradient(120deg, #fde047 0%, #fef08a 100%);
+            padding: 2px 8px;
+            border-radius: 8px;
+            color: #78350f !important;
+            box-decoration-break: clone;
+            -webkit-box-decoration-break: clone;
+            transition: all 0.25s ease;
+        }
+        /* خلفية مائية لطيفة لبطاقات الأنشودة */
+        .chant-ocean-bg {
+            background: linear-gradient(180deg, #eff6ff 0%, #dbeafe 55%, #e0f2fe 100%);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-800 pb-20">
+
+    <!-- شريط علوي ثابت يوضح عنوان الدرس وأدوات التحكم بالصوت -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-rose-100">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- عنوان الدرس -->
+            <div class="flex items-center gap-3">
+                <button type="button" onclick="speakText('Unit 2. Sea Animals. Grammar in Action.')" class="audio-btn bg-gradient-to-r from-rose-500 via-pink-600 to-amber-500 text-white px-5 py-1.5 rounded-full font-bold text-lg sm:text-xl shadow-md flex items-center gap-2" title="اضغط لسماع العنوان">
+                    <span class="en-text">Unit 2: Sea Animals - Grammar in Action</span>
+                    <i class="fa-solid fa-water text-rose-100 text-base"></i>
+                </button>
+                <span class="hidden md:inline-block text-sm font-semibold text-slate-600 bg-slate-100 px-3 py-1 rounded-full">
+                    الصفحة 12 • المقارنة والتفضيل
+                </span>
+            </div>
+
+            <!-- مؤشر المعلمة الصوتية (نظام الصوت التعليمي الهادئ) -->
+            <div id="teacher-status-box" class="flex flex-wrap items-center gap-2.5 bg-teal-50 border border-teal-200 px-3.5 py-1.5 rounded-full shadow-inner">
+                <div class="relative flex items-center justify-center w-8 h-8 rounded-full bg-teal-600 text-white shrink-0">
+                    <span id="teacher-pulse" class="hidden absolute inset-0 rounded-full bg-teal-400 speaking-ring"></span>
+                    <i class="fa-solid fa-chalkboard-user relative z-10 text-sm"></i>
+                </div>
+                <div class="text-xs sm:text-sm">
+                    <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-teal-700">
+                        <span>الصوت:</span>
+                        <select id="teacher-voice-select" onchange="changeTeacherVoice(this.value)" class="bg-white/90 border border-teal-300 rounded-lg px-2 py-0.5 text-[11px] font-bold text-teal-900 focus:outline-none cursor-pointer">
+                            <option value="calm-female" selected>معلمة هادئة (صوت تعليمي 0.76x)</option>
+                            <option value="calm-male">معلم هادئ (صوت تعليمي 0.76x)</option>
+                        </select>
+                        <button type="button" onclick="toggleSpeechSpeed()" id="speed-toggle-btn" class="bg-white/90 hover:bg-teal-100 border border-teal-300 rounded-lg px-2 py-0.5 text-[11px] font-bold text-teal-900 transition cursor-pointer" title="تبديل سرعة النطق للتدريب">
+                            <i class="fa-solid fa-gauge-high text-teal-600"></i> <span id="speed-label">هادئ (0.76x)</span>
+                        </button>
+                    </div>
+                </div>
+                <button type="button" onclick="stopAudio()" id="stop-audio-btn" class="hidden mr-1 bg-rose-100 hover:bg-rose-200 text-rose-700 px-2.5 py-1 rounded-full text-xs font-bold transition">
+                    <i class="fa-solid fa-stop"></i> إيقاف
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- مؤشر القراءة الحي -->
+    <div id="liveReadingToast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 bg-slate-900/95 backdrop-blur-md text-white px-5 py-2.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3 transition-all duration-300 opacity-0 pointer-events-none translate-y-8 max-w-[94vw]">
+        <div class="w-3 h-3 rounded-full bg-emerald-400 animate-ping flex-shrink-0"></div>
+        <div class="truncate" dir="ltr">
+            <span id="toastRateLabel" class="text-[11px] text-slate-400 block font-sans">Calm Educational Voice (0.76x):</span>
+            <span id="toastWord" class="en-text font-black text-amber-300 text-base sm:text-lg tracking-wide">...</span>
+        </div>
+    </div>
+
+    <!-- صندوق الإشعارات اللطيف للأطفال -->
+    <div id="toast-message" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 z-50 hidden bg-slate-800 text-white px-6 py-3 rounded-2xl shadow-xl font-bold text-sm flex items-center gap-2 transition-all">
+        <i class="fa-solid fa-sparkles text-yellow-400"></i>
+        <span id="toast-text">أحسنت!</span>
+    </div>
+
+    <!-- المحتوى الرئيسي للدرس -->
+    <main class="max-w-5xl mx-auto px-4 pt-6 space-y-10">
+
+        <!-- ========================================== -->
+        <!-- القسم الأول (تمرين 1): Listen, point, and say -->
+        <!-- ========================================== -->
+        <section class="bg-white rounded-3xl shadow-lg border border-amber-200 overflow-hidden">
+            <!-- رأس القسم -->
+            <div dir="ltr" class="bg-gradient-to-r from-rose-500 via-orange-500 to-amber-500 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3 clickable-phrase" onclick="speakText('1. Listen, point, and say.')">
+                    <span class="bg-white text-rose-600 w-8 h-8 rounded-full flex items-center justify-center font-extrabold text-lg shadow shrink-0">1</span>
+                    <div>
+                        <h2 class="en-text text-xl sm:text-2xl font-bold tracking-wide">Listen, point, and say.</h2>
+                        <span class="text-xs text-amber-100 font-semibold block">CD1 16 • درجات المقارنة والتفضيل</span>
+                    </div>
+                </div>
+                <button type="button" dir="rtl" onclick="playAllGrammarRows()" class="audio-btn bg-white/25 hover:bg-white/35 text-white border border-white/40 px-4 py-2 rounded-full text-sm font-bold flex items-center gap-2 backdrop-blur-sm shadow">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <span>استمع للجدول كاملاً</span>
+                </button>
+            </div>
+
+            <!-- شريط شرح القاعدة المبسط للأطفال (موسط أفقياً وعمودياً) -->
+            <div class="bg-amber-50/90 border-b border-amber-200 px-5 py-4 flex flex-col items-center justify-center text-center gap-2.5 text-xs sm:text-sm text-amber-950 font-bold">
+                <div class="flex flex-wrap items-center justify-center gap-2">
+                    <i class="fa-solid fa-lightbulb text-amber-500 text-base"></i>
+                    <span>اضغط على أي كلمة لسماع نطقها، أو اضغط على زر السماعة في نهاية كل صف لسماع التدرج كاملاً:</span>
+                </div>
+                <div dir="ltr" class="flex flex-wrap items-center justify-center gap-2 text-xs en-text">
+                    <span class="bg-[#fde68a] border border-amber-400 px-3 py-1 rounded-full text-amber-950 font-extrabold">(الصفة) Adjective</span>
+                    <span class="bg-[#fdba74] border border-orange-400 px-3 py-1 rounded-full text-orange-950 font-extrabold">(مقارنة) + er</span>
+                    <span class="bg-[#f87171] border border-rose-500 px-3 py-1 rounded-full text-white font-extrabold">(تفضيل) the + est</span>
+                </div>
+            </div>
+
+            <!-- جدول المقارنة والتفضيل التفاعلي -->
+            <div dir="ltr" class="p-4 sm:p-6 bg-gradient-to-b from-slate-50 to-white">
+                <div class="rounded-2xl overflow-hidden border-2 border-slate-800 shadow-md divide-y-2 divide-slate-800">
+
+                    <!-- الصف الأول: cute / cuter / the cutest -->
+                    <div id="grammar-row-1" data-speak="cute, cuter, the cutest" class="sentence-box grid grid-cols-12 items-stretch bg-white transition-all">
+                        <button type="button" onclick="speakText('cute', null, false, 'grammar-row-1')" class="col-span-3 sm:col-span-4 bg-[#fde68a] hover:bg-[#fcd34d] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-900 group-hover:scale-105 transition-transform">cute</span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-amber-900/80 mt-0.5">لطيف</span>
+                        </button>
+                        <button type="button" onclick="speakText('cuter', null, false, 'grammar-row-1')" class="col-span-4 sm:col-span-3 bg-[#fdba74] hover:bg-[#fb923c] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-900 group-hover:scale-105 transition-transform">cute<span class="text-rose-800 underline decoration-2">r</span></span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-orange-950/80 mt-0.5">ألطف من</span>
+                        </button>
+                        <button type="button" onclick="speakText('the cutest', null, false, 'grammar-row-1')" class="col-span-4 sm:col-span-4 bg-[#f87171] hover:bg-[#ef4444] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-950 group-hover:scale-105 transition-transform">the cute<span class="text-yellow-100 underline decoration-2">st</span></span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-white mt-0.5">الألطف على الإطلاق</span>
+                        </button>
+                        <button type="button" onclick="speakRowWithPauses(['cute', 'cuter', 'the cutest'], 'grammar-row-1')" class="col-span-1 bg-slate-100 hover:bg-amber-100 text-slate-700 hover:text-amber-800 flex items-center justify-center transition cursor-pointer" title="استمع للصف كاملاً">
+                            <i class="fa-solid fa-volume-high text-base sm:text-lg"></i>
+                        </button>
+                    </div>
+
+                    <!-- الصف الثاني: scary / scarier / the scariest -->
+                    <div id="grammar-row-2" data-speak="scary, scarier, the scariest" class="sentence-box grid grid-cols-12 items-stretch bg-white transition-all">
+                        <button type="button" onclick="speakText('scary', null, false, 'grammar-row-2')" class="col-span-3 sm:col-span-4 bg-[#fde68a] hover:bg-[#fcd34d] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-900 group-hover:scale-105 transition-transform">scary</span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-amber-900/80 mt-0.5">مخيف</span>
+                        </button>
+                        <button type="button" onclick="speakText('scarier', null, false, 'grammar-row-2')" class="col-span-4 sm:col-span-3 bg-[#fdba74] hover:bg-[#fb923c] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-900 group-hover:scale-105 transition-transform">scar<span class="text-rose-800 underline decoration-2">ier</span></span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-orange-950/80 mt-0.5">أكثر إخافة من</span>
+                        </button>
+                        <button type="button" onclick="speakText('the scariest', null, false, 'grammar-row-2')" class="col-span-4 sm:col-span-4 bg-[#f87171] hover:bg-[#ef4444] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-950 group-hover:scale-105 transition-transform">the scar<span class="text-yellow-100 underline decoration-2">iest</span></span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-white mt-0.5">الأكثر إخافة</span>
+                        </button>
+                        <button type="button" onclick="speakRowWithPauses(['scary', 'scarier', 'the scariest'], 'grammar-row-2')" class="col-span-1 bg-slate-100 hover:bg-amber-100 text-slate-700 hover:text-amber-800 flex items-center justify-center transition cursor-pointer" title="استمع للصف كاملاً">
+                            <i class="fa-solid fa-volume-high text-base sm:text-lg"></i>
+                        </button>
+                    </div>
+
+                    <!-- الصف الثالث: fast / faster / the fastest -->
+                    <div id="grammar-row-3" data-speak="fast, faster, the fastest" class="sentence-box grid grid-cols-12 items-stretch bg-white transition-all">
+                        <button type="button" onclick="speakText('fast', null, false, 'grammar-row-3')" class="col-span-3 sm:col-span-4 bg-[#fde68a] hover:bg-[#fcd34d] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-900 group-hover:scale-105 transition-transform">fast</span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-amber-900/80 mt-0.5">سريع</span>
+                        </button>
+                        <button type="button" onclick="speakText('faster', null, false, 'grammar-row-3')" class="col-span-4 sm:col-span-3 bg-[#fdba74] hover:bg-[#fb923c] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-900 group-hover:scale-105 transition-transform">fast<span class="text-rose-800 underline decoration-2">er</span></span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-orange-950/80 mt-0.5">أسرع من</span>
+                        </button>
+                        <button type="button" onclick="speakText('the fastest', null, false, 'grammar-row-3')" class="col-span-4 sm:col-span-4 bg-[#f87171] hover:bg-[#ef4444] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-950 group-hover:scale-105 transition-transform">the fast<span class="text-yellow-100 underline decoration-2">est</span></span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-white mt-0.5">الأسرع على الإطلاق</span>
+                        </button>
+                        <button type="button" onclick="speakRowWithPauses(['fast', 'faster', 'the fastest'], 'grammar-row-3')" class="col-span-1 bg-slate-100 hover:bg-amber-100 text-slate-700 hover:text-amber-800 flex items-center justify-center transition cursor-pointer" title="استمع للصف كاملاً">
+                            <i class="fa-solid fa-volume-high text-base sm:text-lg"></i>
+                        </button>
+                    </div>
+
+                    <!-- الصف الرابع: big / bigger / the biggest -->
+                    <div id="grammar-row-4" data-speak="big, bigger, the biggest" class="sentence-box grid grid-cols-12 items-stretch bg-white transition-all">
+                        <button type="button" onclick="speakText('big', null, false, 'grammar-row-4')" class="col-span-3 sm:col-span-4 bg-[#fde68a] hover:bg-[#fcd34d] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-900 group-hover:scale-105 transition-transform">big</span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-amber-900/80 mt-0.5">كبير</span>
+                        </button>
+                        <button type="button" onclick="speakText('bigger', null, false, 'grammar-row-4')" class="col-span-4 sm:col-span-3 bg-[#fdba74] hover:bg-[#fb923c] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-900 group-hover:scale-105 transition-transform">big<span class="text-rose-800 underline decoration-2">ger</span></span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-orange-950/80 mt-0.5">أكبر من</span>
+                        </button>
+                        <button type="button" onclick="speakText('the biggest', null, false, 'grammar-row-4')" class="col-span-4 sm:col-span-4 bg-[#f87171] hover:bg-[#ef4444] active:scale-95 transition p-3.5 sm:p-4 border-r-2 border-slate-800 flex flex-col items-center justify-center text-center cursor-pointer group">
+                            <span class="en-text text-lg sm:text-2xl font-extrabold text-slate-950 group-hover:scale-105 transition-transform">the big<span class="text-yellow-100 underline decoration-2">gest</span></span>
+                            <span dir="rtl" class="text-[11px] sm:text-xs font-bold text-white mt-0.5">الأكبر على الإطلاق</span>
+                        </button>
+                        <button type="button" onclick="speakRowWithPauses(['big', 'bigger', 'the biggest'], 'grammar-row-4')" class="col-span-1 bg-slate-100 hover:bg-amber-100 text-slate-700 hover:text-amber-800 flex items-center justify-center transition cursor-pointer" title="استمع للصف كاملاً">
+                            <i class="fa-solid fa-volume-high text-base sm:text-lg"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الثاني (تمرين 2): Listen, point, and chant Sea Animals -->
+        <!-- ========================================== -->
+        <section class="bg-white rounded-3xl shadow-lg border border-sky-200 overflow-hidden">
+            <!-- رأس القسم -->
+            <div dir="ltr" class="bg-gradient-to-r from-sky-600 via-blue-600 to-indigo-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3 clickable-phrase" onclick="speakText('2. Listen, point, and chant Sea Animals.')">
+                    <span class="bg-white text-sky-700 w-8 h-8 rounded-full flex items-center justify-center font-extrabold text-lg shadow shrink-0">2</span>
+                    <div>
+                        <h2 class="en-text text-lg sm:text-2xl font-bold tracking-wide">Listen, point, and chant <span class="italic text-sky-200">Sea Animals</span>.</h2>
+                        <span class="text-xs text-sky-100 font-semibold block">CD1 17 • أنشودة الحيوانات البحرية</span>
+                    </div>
+                </div>
+                <button type="button" dir="rtl" onclick="playFullChant()" class="audio-btn ml-auto bg-white/25 hover:bg-white/35 text-white border border-white/40 px-4 py-2 rounded-full text-sm font-bold flex items-center gap-2 backdrop-blur-sm shadow">
+                    <i class="fa-solid fa-music"></i>
+                    <span>استمع للأنشودة كاملة</span>
+                </button>
+            </div>
+
+            <!-- محتوى الأنشودة مقسّم إلى مقطعين واضحين مع الرسوم التوضيحية -->
+            <div class="p-5 sm:p-7 space-y-6 chant-ocean-bg">
+
+                <!-- المقطع الأول: I think ... (cute / cuter / the cutest) -->
+                <div class="bg-white/95 rounded-3xl border-2 border-sky-200 p-5 sm:p-6 shadow-md space-y-4">
+                    <div dir="ltr" class="flex flex-wrap items-center justify-between gap-2 border-b border-sky-100 pb-3">
+                        <button type="button" onclick="speakText('I think ...')" class="en-text text-2xl sm:text-3xl font-extrabold text-slate-900 hover:text-sky-600 transition cursor-pointer">
+                            I think ...
+                        </button>
+                        <button type="button" dir="rtl" onclick="playChantStanza1()" class="audio-btn bg-sky-600 hover:bg-sky-700 text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5 shadow-sm">
+                            <i class="fa-solid fa-volume-high"></i>
+                            <span>استمع للمقطع الأول</span>
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+                        <!-- الجمل الثلاث -->
+                        <div dir="ltr" class="lg:col-span-7 space-y-3">
+                            <!-- السطر 1 -->
+                            <div id="chant-line-1" data-speak="a dolphin is cute." onclick="speakText('a dolphin is cute.', null, false, 'chant-line-1')" class="sentence-box clickable-phrase bg-sky-50/80 hover:bg-sky-100/80 border border-sky-200 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                                <div>
+                                    <p class="sentence-text en-text text-lg sm:text-2xl font-bold text-slate-800">
+                                        a <span class="text-sky-600 font-extrabold">dolphin</span> is <span class="text-sky-600 font-extrabold">cute</span>.
+                                    </p>
+                                    <p dir="rtl" class="text-xs sm:text-sm text-slate-600 font-bold mt-1">الدلفين لطيف.</p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white text-sky-600 border border-sky-200 flex items-center justify-center shrink-0 shadow-sm">
+                                    <i class="fa-solid fa-volume-high text-xs"></i>
+                                </span>
+                            </div>
+
+                            <!-- السطر 2 -->
+                            <div id="chant-line-2" data-speak="a seahorse is cuter than a dolphin." onclick="speakText('a seahorse is cuter than a dolphin.', null, false, 'chant-line-2')" class="sentence-box clickable-phrase bg-amber-50/80 hover:bg-amber-100/80 border border-amber-200 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                                <div>
+                                    <p class="sentence-text en-text text-lg sm:text-2xl font-bold text-slate-800">
+                                        a <span class="text-amber-600 font-extrabold">seahorse</span> is <span class="text-orange-600 font-extrabold">cuter</span> than a <span class="text-sky-600 font-extrabold">dolphin</span>.
+                                    </p>
+                                    <p dir="rtl" class="text-xs sm:text-sm text-slate-600 font-bold mt-1">حصان البحر ألطف من الدلفين.</p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white text-amber-600 border border-amber-200 flex items-center justify-center shrink-0 shadow-sm">
+                                    <i class="fa-solid fa-volume-high text-xs"></i>
+                                </span>
+                            </div>
+
+                            <!-- السطر 3 -->
+                            <div id="chant-line-3" data-speak="a baby seal is the cutest." onclick="speakText('a baby seal is the cutest.', null, false, 'chant-line-3')" class="sentence-box clickable-phrase bg-rose-50/80 hover:bg-rose-100/80 border border-rose-200 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                                <div>
+                                    <p class="sentence-text en-text text-lg sm:text-2xl font-bold text-slate-800">
+                                        a <span class="text-rose-600 font-extrabold">baby seal</span> is the <span class="text-rose-600 font-extrabold">cutest</span>.
+                                    </p>
+                                    <p dir="rtl" class="text-xs sm:text-sm text-slate-600 font-bold mt-1">صغير الفقمة هو الألطف على الإطلاق.</p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white text-rose-600 border border-rose-200 flex items-center justify-center shrink-0 shadow-sm">
+                                    <i class="fa-solid fa-volume-high text-xs"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- الرسم التوضيحي للمقطع الأول: دلفين أولاً ثم حصان البحر ثم صغير الفقمة -->
+                        <div class="lg:col-span-5 bg-gradient-to-b from-sky-100 to-cyan-200 rounded-3xl p-4 border border-sky-300 shadow-inner flex items-center justify-center">
+                            <div dir="ltr" class="grid grid-cols-3 gap-2 w-full items-center">
+                                <!-- 1. Dolphin -->
+                                <button type="button" id="illust-dolphin-1" onclick="speakText('dolphin', null, false, 'illust-dolphin-1')" class="sentence-box flex flex-col items-center justify-center group cursor-pointer p-1.5 rounded-2xl transition" title="اضغط لنطق dolphin">
+                                    <div class="w-full h-24 sm:h-28 animate-float flex items-center justify-center overflow-hidden">
+                                        <svg viewBox="0 0 320 230" class="w-full h-full drop-shadow-sm group-hover:scale-105 transition-transform">
+                                            <defs>
+                                                <linearGradient id="jumpDolphinTop1" x1="0" y1="0" x2="1" y2="1">
+                                                    <stop offset="0%" stop-color="#38bdf8"/>
+                                                    <stop offset="45%" stop-color="#0284c7"/>
+                                                    <stop offset="100%" stop-color="#0369a1"/>
+                                                </linearGradient>
+                                                <linearGradient id="jumpDolphinDark1" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#0369a1"/>
+                                                    <stop offset="100%" stop-color="#1e3a8a"/>
+                                                </linearGradient>
+                                                <linearGradient id="jumpDolphinBelly1" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#ffffff"/>
+                                                    <stop offset="100%" stop-color="#e2e8f0"/>
+                                                </linearGradient>
+                                                <linearGradient id="waterSplash1" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#e0f2fe"/>
+                                                    <stop offset="55%" stop-color="#bae6fd"/>
+                                                    <stop offset="100%" stop-color="#7dd3fc"/>
+                                                </linearGradient>
+                                            </defs>
+                                            <ellipse cx="195" cy="206" rx="108" ry="15" fill="#7dd3fc" opacity="0.6"/>
+                                            <ellipse cx="195" cy="206" rx="82" ry="10" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+                                            <ellipse cx="195" cy="206" rx="54" ry="6" fill="none" stroke="#0284c7" stroke-width="2"/>
+                                            <path d="M68,96 C66,118 76,136 92,140 C98,132 92,112 88,96 Z" fill="url(#jumpDolphinDark1)" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"/>
+                                            <path d="M122,22 C142,6 172,4 186,14 C178,22 170,30 170,40 Z" fill="url(#jumpDolphinTop1)" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"/>
+                                            <path d="M32,96 C38,110 64,104 82,78 C98,74 114,88 134,102 C164,122 188,150 202,182 L216,180 C212,136 196,94 166,64 C132,34 84,32 54,68 Z" fill="url(#jumpDolphinBelly1)" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"/>
+                                            <path d="M6,82 C4,74 14,70 28,68 C34,64 36,56 38,48 C48,18 96,10 144,24 C194,40 226,96 220,178 L206,182 C202,144 188,108 162,88 C134,68 106,68 82,72 C68,74 56,82 42,88 C24,96 8,92 6,82 Z" fill="url(#jumpDolphinTop1)" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+                                            <path d="M38,48 C48,18 96,10 144,24 C194,40 226,96 220,178 L212,178 C216,102 184,48 138,32 C94,18 52,26 42,54 Z" fill="#0369a1" opacity="0.55"/>
+                                            <path d="M52,46 C64,26 98,20 132,30 C100,26 68,32 52,46 Z" fill="#ffffff" opacity="0.85"/>
+                                            <path d="M150,36 C178,50 198,74 210,104 C196,78 176,54 150,36 Z" fill="#ffffff" opacity="0.75"/>
+                                            <path d="M32,88 C44,98 64,90 78,72 C64,78 48,84 32,88 Z" fill="#7f1d1d" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+                                            <path d="M36,90 Q50,82 64,82 Q52,96 36,90 Z" fill="#fb7185"/>
+                                            <path d="M96,98 C100,130 118,154 146,162 C142,148 134,126 126,102 C118,96 106,96 96,98 Z" fill="url(#jumpDolphinTop1)" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"/>
+                                            <path d="M102,102 C106,128 120,148 140,156 C126,144 114,124 108,102 Z" fill="#38bdf8" opacity="0.7"/>
+                                            <circle cx="86" cy="58" r="7.5" fill="#1e3a8a" stroke="#ffffff" stroke-width="2"/>
+                                            <circle cx="87" cy="58" r="4.5" fill="#0f172a"/>
+                                            <circle cx="84.5" cy="55.5" r="2.2" fill="#ffffff"/>
+                                            <path d="M98,164 C104,186 116,202 136,206 C174,212 222,212 254,204 C272,198 282,180 288,156 C280,164 274,174 268,182 C266,162 264,136 258,118 C252,134 248,156 244,174 C236,162 228,148 222,138 C218,154 214,170 208,180 C196,178 186,172 178,162 C170,150 162,134 152,126 C152,144 156,162 162,174 C148,166 138,152 132,140 C130,154 132,168 136,178 C122,174 110,168 98,164 Z" fill="url(#waterSplash1)" stroke="#7dd3fc" stroke-width="2" stroke-linejoin="round"/>
+                                            <circle cx="92" cy="148" r="3.5" fill="#bae6fd"/>
+                                            <circle cx="106" cy="136" r="2.5" fill="#7dd3fc"/>
+                                            <circle cx="236" cy="116" r="3.8" fill="#bae6fd"/>
+                                            <circle cx="272" cy="134" r="3" fill="#7dd3fc"/>
+                                            <circle cx="296" cy="148" r="3.5" fill="#bae6fd"/>
+                                            <circle cx="284" cy="176" r="2.5" fill="#7dd3fc"/>
+                                        </svg>
+                                    </div>
+                                </button>
+
+                                <!-- 2. Seahorse -->
+                                <button type="button" id="illust-seahorse-1" onclick="speakText('seahorse', null, false, 'illust-seahorse-1')" class="sentence-box flex flex-col items-center justify-center group cursor-pointer p-1.5 rounded-2xl transition" title="اضغط لنطق seahorse">
+                                    <div class="w-full h-24 sm:h-28 animate-float-delayed flex items-center justify-center overflow-hidden">
+                                        <svg viewBox="30 6 165 252" preserveAspectRatio="xMidYMid meet" class="w-full h-full drop-shadow-sm group-hover:scale-105 transition-transform">
+                                            <defs>
+                                                <linearGradient id="seahorseBody12" x1="0" y1="0" x2="1" y2="1">
+                                                    <stop offset="0%" stop-color="#facc15"/>
+                                                    <stop offset="40%" stop-color="#f59e0b"/>
+                                                    <stop offset="100%" stop-color="#ea580c"/>
+                                                </linearGradient>
+                                                <linearGradient id="seahorseBlue12" x1="0" y1="0" x2="1" y2="1">
+                                                    <stop offset="0%" stop-color="#38bdf8"/>
+                                                    <stop offset="55%" stop-color="#0284c7"/>
+                                                    <stop offset="100%" stop-color="#0369a1"/>
+                                                </linearGradient>
+                                            </defs>
+                                            <path d="M90,44 L86,21 L102,32 L114,10 L126,30 L144,18 L143,39 L162,35 L153,54 L171,59 L157,76 L173,88 L157,103 L170,118 L154,132 L164,148 L146,159 L140,148 L135,55 Z" fill="url(#seahorseBlue12)" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+                                            <path d="M132,148 L169,133 C182,150 180,180 160,195 L130,175 Z" fill="#38bdf8" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+                                            <line x1="133" y1="156" x2="170" y2="152" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+                                            <line x1="133" y1="164" x2="169" y2="168" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+                                            <line x1="132" y1="172" x2="160" y2="184" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+                                            <path d="M97,118 C80,140 82,182 112,206 L126,196 C106,172 104,142 114,122 Z" fill="url(#seahorseBlue12)" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+                                            <path d="M103,121 C90,144 92,178 115,200" fill="none" stroke="#bae6fd" stroke-width="4.5" stroke-linecap="round"/>
+                                            <path d="M112,203 C126,214 137,224 137,235 L146,224 C143,209 130,199 118,192 Z" fill="#0284c7"/>
+                                            <path d="M94,42 C123,29 154,48 156,83 C157,106 147,122 143,140 C139,160 150,188 156,211 C162,235 145,254 120,252 C97,250 91,227 104,217 C115,210 125,219 119,227 C115,232 108,230 110,225 C102,229 105,241 118,241 C135,241 143,225 135,209 C122,188 101,175 101,148 C101,132 108,124 97,118 C104,108 112,102 114,96 C102,98 91,92 82,92 C70,92 64,105 51,103 C41,101 39,86 49,83 C60,81 70,74 76,59 C80,49 87,45 94,42 Z" fill="url(#seahorseBody12)" stroke="#0f172a" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+                                            <path d="M90,134 Q108,136 125,135" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+                                            <path d="M87,150 Q108,152 128,150" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+                                            <path d="M90,166 Q110,168 130,165" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+                                            <path d="M97,182 Q115,183 133,180" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+                                            <path d="M108,197 Q122,197 137,193" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+                                            <path d="M114,96 C126,94 134,86 135,75" fill="none" stroke="#0f172a" stroke-width="3.8" stroke-linecap="round"/>
+                                            <path d="M51,88 Q54,91 57,88" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+                                            <ellipse cx="74" cy="60" rx="8.5" ry="11.5" fill="#bae6fd" stroke="#0f172a" stroke-width="3.8"/>
+                                            <ellipse cx="72" cy="60" rx="4.8" ry="6.8" fill="#0f172a"/>
+                                            <circle cx="71" cy="57" r="2.2" fill="#ffffff"/>
+                                            <circle cx="99" cy="63" r="15" fill="#bae6fd" stroke="#0f172a" stroke-width="3.8"/>
+                                            <circle cx="98" cy="63" r="8.8" fill="#0f172a"/>
+                                            <circle cx="95" cy="59" r="3.4" fill="#ffffff"/>
+                                        </svg>
+                                    </div>
+                                </button>
+
+                                <!-- 3. Baby Seal -->
+                                <button type="button" id="illust-babyseal-1" onclick="speakText('baby seal', null, false, 'illust-babyseal-1')" class="sentence-box flex flex-col items-center justify-center group cursor-pointer p-1.5 rounded-2xl transition" title="اضغط لنطق baby seal">
+                                    <div class="w-full h-24 sm:h-28 animate-float flex items-center justify-center overflow-hidden">
+                                        <svg viewBox="10 0 280 235" preserveAspectRatio="xMidYMid meet" class="w-full h-full drop-shadow-sm group-hover:scale-105 transition-transform">
+                                            <ellipse cx="145" cy="204" rx="126" ry="22" fill="#e2e8f0" opacity="0.85"/>
+                                            <path d="M132,96 C158,108 178,136 202,150 C216,156 226,150 238,142 C244,138 250,141 247,147 C244,151 240,153 240,153 C248,151 256,151 257,156 C258,160 250,162 243,163 C251,163 258,165 258,170 C258,174 249,175 241,174 C248,177 254,180 252,185 C250,189 241,187 233,183 C238,188 240,192 236,195 C232,197 224,191 218,184 C202,196 174,202 146,196 Z" fill="#5c473b"/>
+                                            <path d="M104,12 C134,12 152,32 152,58 C152,74 144,86 142,96 C142,118 156,156 164,184 C172,188 184,190 190,194 C194,197 190,201 180,201 C186,204 192,207 190,211 C188,214 179,213 172,211 C179,215 186,219 184,223 C181,226 168,224 156,220 C142,216 132,208 132,202 L76,202 C76,208 66,216 52,220 C40,224 27,226 24,223 C22,219 29,215 36,211 C29,213 20,214 18,211 C16,207 22,204 28,201 C18,201 14,197 18,194 C24,190 36,188 44,184 C52,156 66,118 66,96 C64,86 56,74 56,58 C56,32 74,12 104,12 Z" fill="#5c473b"/>
+                                            <path d="M101,13 Q97,6 91,3" fill="none" stroke="#5c473b" stroke-width="2.2" stroke-linecap="round"/>
+                                            <path d="M105,13 Q102,5 96,1" fill="none" stroke="#5c473b" stroke-width="2.2" stroke-linecap="round"/>
+                                            <path d="M68,202 C68,162 82,134 104,134 C126,134 140,162 140,202 C122,207 86,207 68,202 Z" fill="#9c8273"/>
+                                            <path d="M77,37 Q83,34 88,37" fill="none" stroke="#3b2c24" stroke-width="2.6" stroke-linecap="round"/>
+                                            <path d="M120,37 Q125,34 131,37" fill="none" stroke="#3b2c24" stroke-width="2.6" stroke-linecap="round"/>
+                                            <circle cx="85" cy="51" r="10.5" fill="#ffffff"/>
+                                            <circle cx="86.5" cy="51.5" r="6.2" fill="#0f172a"/>
+                                            <circle cx="84.5" cy="49" r="2.2" fill="#ffffff"/>
+                                            <circle cx="123" cy="51" r="10.5" fill="#ffffff"/>
+                                            <circle cx="121.5" cy="51.5" r="6.2" fill="#0f172a"/>
+                                            <circle cx="119.5" cy="49" r="2.2" fill="#ffffff"/>
+                                            <path d="M104,61 C124,61 142,68 142,79 C142,88 131,93 120,92 C116,98 110,101 104,101 C98,101 92,98 88,92 C77,93 66,88 66,79 C66,68 84,61 104,61 Z" fill="#c7b6a7"/>
+                                            <ellipse cx="104" cy="67" rx="9.5" ry="6.2" fill="#6b2121" stroke="#0f172a" stroke-width="1.6"/>
+                                            <ellipse cx="104" cy="65" rx="5.5" ry="2.2" fill="#993b3b" opacity="0.7"/>
+                                            <line x1="104" y1="73" x2="104" y2="83" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+                                            <path d="M90,81 Q97,89 104,82 Q111,89 118,81" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+                                            <path d="M92,74 Q80,71 70,74" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+                                            <path d="M91,77 Q79,77 69,80" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+                                            <path d="M92,80 Q81,82 72,86" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+                                            <path d="M116,74 Q128,71 138,74" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+                                            <path d="M117,77 Q129,77 139,80" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+                                            <path d="M116,80 Q127,82 136,86" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round"/>
+                                        </svg>
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- المقطع الثاني: I think ... (fast / faster / the fastest) -->
+                <div class="bg-white/95 rounded-3xl border-2 border-indigo-200 p-5 sm:p-6 shadow-md space-y-4">
+                    <div dir="ltr" class="flex flex-wrap items-center justify-between gap-2 border-b border-indigo-100 pb-3">
+                        <button type="button" onclick="speakText('I think ...')" class="en-text text-2xl sm:text-3xl font-extrabold text-slate-900 hover:text-indigo-600 transition cursor-pointer">
+                            I think ...
+                        </button>
+                        <button type="button" dir="rtl" onclick="playChantStanza2()" class="audio-btn bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5 shadow-sm">
+                            <i class="fa-solid fa-volume-high"></i>
+                            <span>استمع للمقطع الثاني</span>
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+                        <!-- الجمل الثلاث -->
+                        <div dir="ltr" class="lg:col-span-7 space-y-3">
+                            <!-- السطر 4 -->
+                            <div id="chant-line-4" data-speak="whales are fast." onclick="speakText('whales are fast.', null, false, 'chant-line-4')" class="sentence-box clickable-phrase bg-blue-50/80 hover:bg-blue-100/80 border border-blue-200 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                                <div>
+                                    <p class="sentence-text en-text text-lg sm:text-2xl font-bold text-slate-800">
+                                        <span class="text-blue-600 font-extrabold">whales</span> are <span class="text-blue-600 font-extrabold">fast</span>.
+                                    </p>
+                                    <p dir="rtl" class="text-xs sm:text-sm text-slate-600 font-bold mt-1">الحيتان سريعة.</p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white text-blue-600 border border-blue-200 flex items-center justify-center shrink-0 shadow-sm">
+                                    <i class="fa-solid fa-volume-high text-xs"></i>
+                                </span>
+                            </div>
+
+                            <!-- السطر 5 -->
+                            <div id="chant-line-5" data-speak="sharks are faster than whales." onclick="speakText('sharks are faster than whales.', null, false, 'chant-line-5')" class="sentence-box clickable-phrase bg-teal-50/80 hover:bg-teal-100/80 border border-teal-200 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                                <div>
+                                    <p class="sentence-text en-text text-lg sm:text-2xl font-bold text-slate-800">
+                                        <span class="text-teal-700 font-extrabold">sharks</span> are <span class="text-orange-600 font-extrabold">faster</span> than <span class="text-blue-600 font-extrabold">whales</span>.
+                                    </p>
+                                    <p dir="rtl" class="text-xs sm:text-sm text-slate-600 font-bold mt-1">أسماك القرش أسرع من الحيتان.</p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white text-teal-600 border border-teal-200 flex items-center justify-center shrink-0 shadow-sm">
+                                    <i class="fa-solid fa-volume-high text-xs"></i>
+                                </span>
+                            </div>
+
+                            <!-- السطر 6 -->
+                            <div id="chant-line-6" data-speak="dolphins are the fastest." onclick="speakText('dolphins are the fastest.', null, false, 'chant-line-6')" class="sentence-box clickable-phrase bg-indigo-50/80 hover:bg-indigo-100/80 border border-indigo-200 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                                <div>
+                                    <p class="sentence-text en-text text-lg sm:text-2xl font-bold text-slate-800">
+                                        <span class="text-indigo-600 font-extrabold">dolphins</span> are the <span class="text-rose-600 font-extrabold">fastest</span>.
+                                    </p>
+                                    <p dir="rtl" class="text-xs sm:text-sm text-slate-600 font-bold mt-1">الدلافين هي الأسرع على الإطلاق.</p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-white text-indigo-600 border border-indigo-200 flex items-center justify-center shrink-0 shadow-sm">
+                                    <i class="fa-solid fa-volume-high text-xs"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- الرسم التوضيحي للمقطع الثاني: دلفين أولاً ثم سمكة قرش ثم حوت -->
+                        <div class="lg:col-span-5 bg-gradient-to-b from-blue-100 to-sky-200 rounded-3xl p-4 border border-blue-300 shadow-inner flex items-center justify-center">
+                            <div dir="ltr" class="grid grid-cols-3 gap-2 w-full items-center">
+                                <!-- 1. Dolphin -->
+                                <button type="button" id="illust-dolphin-2" onclick="speakText('dolphin', null, false, 'illust-dolphin-2')" class="sentence-box flex flex-col items-center justify-center group cursor-pointer p-1.5 rounded-2xl transition" title="اضغط لنطق dolphin">
+                                    <div class="w-full h-24 sm:h-28 animate-float flex items-center justify-center overflow-hidden">
+                                        <svg viewBox="0 0 320 230" class="w-full h-full drop-shadow-sm group-hover:scale-105 transition-transform">
+                                            <defs>
+                                                <linearGradient id="jumpDolphinTop2" x1="0" y1="0" x2="1" y2="1">
+                                                    <stop offset="0%" stop-color="#38bdf8"/>
+                                                    <stop offset="45%" stop-color="#0284c7"/>
+                                                    <stop offset="100%" stop-color="#0369a1"/>
+                                                </linearGradient>
+                                                <linearGradient id="jumpDolphinDark2" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#0369a1"/>
+                                                    <stop offset="100%" stop-color="#1e3a8a"/>
+                                                </linearGradient>
+                                                <linearGradient id="jumpDolphinBelly2" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#ffffff"/>
+                                                    <stop offset="100%" stop-color="#e2e8f0"/>
+                                                </linearGradient>
+                                                <linearGradient id="waterSplash2" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="#e0f2fe"/>
+                                                    <stop offset="55%" stop-color="#bae6fd"/>
+                                                    <stop offset="100%" stop-color="#7dd3fc"/>
+                                                </linearGradient>
+                                            </defs>
+                                            <ellipse cx="195" cy="206" rx="108" ry="15" fill="#7dd3fc" opacity="0.6"/>
+                                            <ellipse cx="195" cy="206" rx="82" ry="10" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+                                            <ellipse cx="195" cy="206" rx="54" ry="6" fill="none" stroke="#0284c7" stroke-width="2"/>
+                                            <path d="M68,96 C66,118 76,136 92,140 C98,132 92,112 88,96 Z" fill="url(#jumpDolphinDark2)" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"/>
+                                            <path d="M122,22 C142,6 172,4 186,14 C178,22 170,30 170,40 Z" fill="url(#jumpDolphinTop2)" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"/>
+                                            <path d="M32,96 C38,110 64,104 82,78 C98,74 114,88 134,102 C164,122 188,150 202,182 L216,180 C212,136 196,94 166,64 C132,34 84,32 54,68 Z" fill="url(#jumpDolphinBelly2)" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"/>
+                                            <path d="M6,82 C4,74 14,70 28,68 C34,64 36,56 38,48 C48,18 96,10 144,24 C194,40 226,96 220,178 L206,182 C202,144 188,108 162,88 C134,68 106,68 82,72 C68,74 56,82 42,88 C24,96 8,92 6,82 Z" fill="url(#jumpDolphinTop2)" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+                                            <path d="M38,48 C48,18 96,10 144,24 C194,40 226,96 220,178 L212,178 C216,102 184,48 138,32 C94,18 52,26 42,54 Z" fill="#0369a1" opacity="0.55"/>
+                                            <path d="M52,46 C64,26 98,20 132,30 C100,26 68,32 52,46 Z" fill="#ffffff" opacity="0.85"/>
+                                            <path d="M150,36 C178,50 198,74 210,104 C196,78 176,54 150,36 Z" fill="#ffffff" opacity="0.75"/>
+                                            <path d="M32,88 C44,98 64,90 78,72 C64,78 48,84 32,88 Z" fill="#7f1d1d" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+                                            <path d="M36,90 Q50,82 64,82 Q52,96 36,90 Z" fill="#fb7185"/>
+                                            <path d="M96,98 C100,130 118,154 146,162 C142,148 134,126 126,102 C118,96 106,96 96,98 Z" fill="url(#jumpDolphinTop2)" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"/>
+                                            <path d="M102,102 C106,128 120,148 140,156 C126,144 114,124 108,102 Z" fill="#38bdf8" opacity="0.7"/>
+                                            <circle cx="86" cy="58" r="7.5" fill="#1e3a8a" stroke="#ffffff" stroke-width="2"/>
+                                            <circle cx="87" cy="58" r="4.5" fill="#0f172a"/>
+                                            <circle cx="84.5" cy="55.5" r="2.2" fill="#ffffff"/>
+                                            <path d="M98,164 C104,186 116,202 136,206 C174,212 222,212 254,204 C272,198 282,180 288,156 C280,164 274,174 268,182 C266,162 264,136 258,118 C252,134 248,156 244,174 C236,162 228,148 222,138 C218,154 214,170 208,180 C196,178 186,172 178,162 C170,150 162,134 152,126 C152,144 156,162 162,174 C148,166 138,152 132,140 C130,154 132,168 136,178 C122,174 110,168 98,164 Z" fill="url(#waterSplash2)" stroke="#7dd3fc" stroke-width="2" stroke-linejoin="round"/>
+                                            <circle cx="92" cy="148" r="3.5" fill="#bae6fd"/>
+                                            <circle cx="106" cy="136" r="2.5" fill="#7dd3fc"/>
+                                            <circle cx="236" cy="116" r="3.8" fill="#bae6fd"/>
+                                            <circle cx="272" cy="134" r="3" fill="#7dd3fc"/>
+                                            <circle cx="296" cy="148" r="3.5" fill="#bae6fd"/>
+                                            <circle cx="284" cy="176" r="2.5" fill="#7dd3fc"/>
+                                        </svg>
+                                    </div>
+                                </button>
+
+                                <!-- 2. Shark -->
+                                <button type="button" id="illust-shark-2" onclick="speakText('shark', null, false, 'illust-shark-2')" class="sentence-box flex flex-col items-center justify-center group cursor-pointer p-1.5 rounded-2xl transition" title="اضغط لنطق shark">
+                                    <div class="w-full h-24 sm:h-28 animate-float-delayed flex items-center justify-center overflow-hidden">
+                                        <svg viewBox="0 10 175 145" class="w-full h-full drop-shadow-sm group-hover:scale-105 transition-transform">
+                                            <path d="M68,54 C74,30 88,18 96,18 C94,32 94,46 98,58 Z" fill="#0284c7" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round"/>
+                                            <path d="M14,76 C22,106 58,116 96,104 C118,97 132,88 140,82 L134,76 C112,88 86,90 66,80 C48,88 26,86 14,76 Z" fill="#f1f5f9" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round"/>
+                                            <path d="M10,66 C22,48 56,46 96,58 C118,65 130,72 140,74 L162,44 C166,42 166,48 158,68 C154,78 154,86 158,96 C162,106 160,112 154,108 L138,84 C122,94 98,100 76,92 C60,86 50,78 36,78 C22,78 12,74 10,66 Z" fill="#0369a1" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round"/>
+                                            <path d="M74,88 C84,112 102,134 118,142 C122,143 122,134 110,116 C100,102 92,92 84,86 Z" fill="#0284c7" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round"/>
+                                            <circle cx="42" cy="63" r="6" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+                                            <circle cx="41" cy="63" r="3.5" fill="#0f172a"/>
+                                            <circle cx="39.5" cy="61" r="1.4" fill="#ffffff"/>
+                                        </svg>
+                                    </div>
+                                </button>
+
+                                <!-- 3. Whale -->
+                                <button type="button" id="illust-whale-2" onclick="speakText('whale', null, false, 'illust-whale-2')" class="sentence-box flex flex-col items-center justify-center group cursor-pointer p-1.5 rounded-2xl transition" title="اضغط لنطق whale">
+                                    <div class="w-full h-24 sm:h-28 animate-float flex items-center justify-center overflow-hidden">
+                                        <svg viewBox="5 15 250 225" class="w-full h-full drop-shadow-sm group-hover:scale-105 transition-transform">
+                                            <path d="M26,154 C36,196 82,218 134,204 C174,193 198,162 204,124 L178,136 C152,162 118,166 96,154 C68,162 42,160 26,154 Z" fill="#bae6fd" stroke="#0f172a" stroke-width="3.5" stroke-linejoin="round"/>
+                                            <path d="M22,126 C24,84 58,64 98,74 C134,84 156,120 176,118 C192,116 198,98 192,82 C172,72 162,50 176,28 C174,48 184,64 202,68 C218,70 234,62 248,48 C246,74 230,90 208,92 C208,124 192,154 162,166 C136,176 112,170 96,154 C74,162 46,162 26,154 C14,148 12,134 22,126 Z" fill="#2563eb" stroke="#0f172a" stroke-width="3.6" stroke-linejoin="round"/>
+                                            <path d="M104,164 C116,192 138,218 156,226 C164,228 164,214 150,192 C140,176 128,164 118,158 Z" fill="#1d4ed8" stroke="#0f172a" stroke-width="3.5" stroke-linejoin="round"/>
+                                            <ellipse cx="82" cy="118" rx="12" ry="15" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+                                            <circle cx="84" cy="119" r="6" fill="#0f172a"/>
+                                            <circle cx="81" cy="114" r="3" fill="#ffffff"/>
+                                        </svg>
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- القسم الثالث: معمل تكوين الجمل والاختبار السريع -->
+        <!-- ========================================== -->
+        <section class="bg-white rounded-3xl shadow-lg border border-emerald-200 overflow-hidden">
+            <div class="bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 rounded-full bg-white text-emerald-700 font-extrabold flex items-center justify-center text-lg shadow shrink-0">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </span>
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-extrabold">كوّن جملتك وانطقها <span class="en-text">(Grammar Builder)</span></h3>
+                        <p class="text-xs text-emerald-100 font-semibold">اختر الصفة وشاهد كيف تتغير القاعدة وتنطقها المعلمة</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-5 bg-gradient-to-b from-emerald-50/40 to-white">
+                <!-- أزرار اختيار الصفة -->
+                <div dir="ltr" class="flex flex-wrap items-center justify-center gap-2.5">
+                    <button type="button" onclick="setBuilderGroup('cute', this)" class="builder-tab-btn px-4 py-2 rounded-2xl font-extrabold text-sm sm:text-base bg-amber-500 text-white border-2 border-amber-600 shadow-sm transition en-text cursor-pointer">
+                        cute → cuter → the cutest
+                    </button>
+                    <button type="button" onclick="setBuilderGroup('fast', this)" class="builder-tab-btn px-4 py-2 rounded-2xl font-extrabold text-sm sm:text-base bg-white text-slate-700 border-2 border-slate-200 hover:border-amber-400 transition en-text cursor-pointer">
+                        fast → faster → the fastest
+                    </button>
+                    <button type="button" onclick="setBuilderGroup('scary', this)" class="builder-tab-btn px-4 py-2 rounded-2xl font-extrabold text-sm sm:text-base bg-white text-slate-700 border-2 border-slate-200 hover:border-amber-400 transition en-text cursor-pointer">
+                        scary → scarier → the scariest
+                    </button>
+                    <button type="button" onclick="setBuilderGroup('big', this)" class="builder-tab-btn px-4 py-2 rounded-2xl font-extrabold text-sm sm:text-base bg-white text-slate-700 border-2 border-slate-200 hover:border-amber-400 transition en-text cursor-pointer">
+                        big → bigger → the biggest
+                    </button>
+                </div>
+
+                <!-- بطاقات الجمل الثلاث الناتجة -->
+                <div dir="ltr" id="builder-cards" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <!-- يتم تحديثها ديناميكياً عبر JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- اختبار القواعد والاستماع السريع -->
+        <section class="bg-white rounded-3xl shadow-lg border border-amber-200 overflow-hidden">
+            <div class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 p-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-white">
+                <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 rounded-full bg-white text-amber-600 font-extrabold flex items-center justify-center text-lg shadow shrink-0">
+                        <i class="fa-solid fa-star"></i>
+                    </span>
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-extrabold">تحدي الأبطال <span class="en-text">(Grammar Quiz)</span></h3>
+                        <p class="text-xs text-amber-100 font-semibold">أكمل الجملة بالصيغة الصحيحة للمقارنة أو التفضيل</p>
+                    </div>
+                </div>
+                <div class="bg-white/25 backdrop-blur-sm border border-white/40 text-white font-extrabold px-4 py-1.5 rounded-full text-sm">
+                    النقاط: <span id="quiz-score" class="text-yellow-200 en-text text-base">0</span>
+                </div>
+            </div>
+
+            <div class="p-6 text-center space-y-5 bg-gradient-to-b from-amber-50/40 to-white">
+                <div dir="ltr" class="bg-white border-2 border-amber-200 rounded-2xl p-4 max-w-2xl mx-auto shadow-sm space-y-2">
+                    <div class="flex items-center justify-center gap-2">
+                        <button type="button" onclick="speakQuizQuestion()" class="audio-btn w-9 h-9 rounded-full bg-amber-500 hover:bg-amber-600 text-white flex items-center justify-center shadow" title="استمع للجملة">
+                            <i class="fa-solid fa-volume-high text-sm"></i>
+                        </button>
+                        <p id="quiz-question-en" class="en-text text-xl sm:text-2xl font-extrabold text-slate-800">
+                            A seahorse is ______ than a dolphin.
+                        </p>
+                    </div>
+                    <p id="quiz-question-ar" dir="rtl" class="text-xs sm:text-sm font-bold text-slate-500">
+                        حصان البحر ______ من الدلفين.
+                    </p>
+                </div>
+
+                <div id="quiz-options" dir="ltr" class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl mx-auto">
+                    <!-- خيارات الإجابة -->
+                </div>
+
+                <div id="quiz-feedback" class="hidden font-bold text-sm sm:text-base py-2.5 px-5 rounded-2xl max-w-md mx-auto"></div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- شارة رقم الصفحة والوحدة: UNIT 2 • PAGE 12 -->
+        <!-- ========================================== -->
+        <div class="flex justify-center pt-2">
+            <div dir="ltr" onclick="speakText('Unit 2, Page 12. Grammar in Action.')" title="اضغط للاستماع لرقم الصفحة" class="clickable-phrase bg-[#fffbeb] border border-amber-200/80 rounded-3xl p-3 sm:px-6 shadow-md inline-flex items-center gap-4">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-rose-500 via-pink-600 to-amber-600 text-white font-extrabold text-xl sm:text-2xl flex items-center justify-center shadow-md shrink-0 en-text">
+                    12
+                </div>
+                <div class="text-left">
+                    <div class="en-text text-lg sm:text-xl font-extrabold text-teal-900 tracking-wide flex items-center gap-1.5">
+                        <span>UNIT 2</span>
+                        <span class="text-teal-700">•</span>
+                        <span>PAGE <span class="text-rose-600">12</span></span>
+                    </div>
+                    <p dir="rtl" class="text-xs sm:text-sm font-bold text-amber-800 mt-0.5 flex items-center gap-1.5">
+                        <i class="fa-solid fa-book-open text-rose-500"></i>
+                        <span>صفحة ١٢ • كتاب الطالب</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- تذييل تعليمي -->
+    <footer class="max-w-5xl mx-auto px-4 pt-8 pb-4 text-center">
+        <div class="bg-white/85 border border-slate-200/80 rounded-2xl py-3 px-6 inline-flex flex-wrap items-center justify-center gap-3 shadow-sm text-xs sm:text-sm text-slate-600">
+            <span class="en-text font-extrabold text-teal-700 tracking-wide">LANGUA LEARN</span>
+            <span class="text-slate-300">•</span>
+            <span class="font-bold text-slate-700">جميع الحقوق محفوظة للأستاذ: ماجد سعد السويهري</span>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- البرمجة التفاعلية ونظام الصوت التعليمي الهادئ -->
+    <!-- ========================================== -->
+    <script>
+        // --- بيانات الجدول التفاعلي (تمرين 1) ---
+        const grammarRows = [
+            { words: ['cute', 'cuter', 'the cutest'], rowId: 'grammar-row-1' },
+            { words: ['scary', 'scarier', 'the scariest'], rowId: 'grammar-row-2' },
+            { words: ['fast', 'faster', 'the fastest'], rowId: 'grammar-row-3' },
+            { words: ['big', 'bigger', 'the biggest'], rowId: 'grammar-row-4' }
+        ];
+
+        // --- بيانات الأنشودة (تمرين 2) ---
+        const chantStanza1 = [
+            { text: "I think ...", lineId: null },
+            { text: "a dolphin is cute.", lineId: "chant-line-1" },
+            { text: "a seahorse is cuter than a dolphin.", lineId: "chant-line-2" },
+            { text: "a baby seal is the cutest.", lineId: "chant-line-3" }
+        ];
+
+        const chantStanza2 = [
+            { text: "I think ...", lineId: null },
+            { text: "whales are fast.", lineId: "chant-line-4" },
+            { text: "sharks are faster than whales.", lineId: "chant-line-5" },
+            { text: "dolphins are the fastest.", lineId: "chant-line-6" }
+        ];
+
+        // --- بيانات معمل تكوين الجمل (Grammar Builder) ---
+        const builderGroups = {
+            cute: [
+                { badge: '1. الصفة (Adjective)', bg: 'bg-[#fde68a] border-amber-400', en: 'A dolphin is cute.', ar: 'الدلفين لطيف.' },
+                { badge: '2. المقارنة (+ er than)', bg: 'bg-[#fdba74] border-orange-400', en: 'A seahorse is cuter than a dolphin.', ar: 'حصان البحر ألطف من الدلفين.' },
+                { badge: '3. التفضيل (the + est)', bg: 'bg-[#f87171] border-rose-500 text-white', en: 'A baby seal is the cutest.', ar: 'صغير الفقمة هو الألطف.' }
+            ],
+            fast: [
+                { badge: '1. الصفة (Adjective)', bg: 'bg-[#fde68a] border-amber-400', en: 'Whales are fast.', ar: 'الحيتان سريعة.' },
+                { badge: '2. المقارنة (+ er than)', bg: 'bg-[#fdba74] border-orange-400', en: 'Sharks are faster than whales.', ar: 'أسماك القرش أسرع من الحيتان.' },
+                { badge: '3. التفضيل (the + est)', bg: 'bg-[#f87171] border-rose-500 text-white', en: 'Dolphins are the fastest.', ar: 'الدلافين هي الأسرع.' }
+            ],
+            scary: [
+                { badge: '1. الصفة (Adjective)', bg: 'bg-[#fde68a] border-amber-400', en: 'A crab is scary.', ar: 'السلطعون مخيف.' },
+                { badge: '2. المقارنة (+ ier than)', bg: 'bg-[#fdba74] border-orange-400', en: 'An eel is scarier than a crab.', ar: 'ثعبان البحر أكثر إخافة من السلطعون.' },
+                { badge: '3. التفضيل (the + iest)', bg: 'bg-[#f87171] border-rose-500 text-white', en: 'Sharks are the scariest.', ar: 'أسماك القرش هي الأكثر إخافة.' }
+            ],
+            big: [
+                { badge: '1. الصفة (Adjective)', bg: 'bg-[#fde68a] border-amber-400', en: 'A seal is big.', ar: 'الفقمة كبيرة.' },
+                { badge: '2. المقارنة (+ ger than)', bg: 'bg-[#fdba74] border-orange-400', en: 'A walrus is bigger than a seal.', ar: 'فظ البحر أكبر من الفقمة.' },
+                { badge: '3. التفضيل (the + gest)', bg: 'bg-[#f87171] border-rose-500 text-white', en: 'A whale is the biggest.', ar: 'الحوت هو الأكبر على الإطلاق.' }
+            ]
+        };
+
+        /**
+         * يحدّث بطاقات معمل تكوين الجمل بناءً على المجموعة المختارة
+         */
+        function setBuilderGroup(groupKey, btnEl) {
+            try {
+                if (btnEl) {
+                    document.querySelectorAll('.builder-tab-btn').forEach(b => {
+                        b.className = 'builder-tab-btn px-4 py-2 rounded-2xl font-extrabold text-sm sm:text-base bg-white text-slate-700 border-2 border-slate-200 hover:border-amber-400 transition en-text cursor-pointer';
+                    });
+                    btnEl.className = 'builder-tab-btn px-4 py-2 rounded-2xl font-extrabold text-sm sm:text-base bg-amber-500 text-white border-2 border-amber-600 shadow-sm transition en-text cursor-pointer';
+                }
+
+                const container = document.getElementById('builder-cards');
+                if (!container) return;
+                const items = builderGroups[groupKey] || builderGroups.cute;
+
+                container.innerHTML = items.map((item, idx) => {
+                    const cardId = `builder-card-${idx}`;
+                    const escapedEn = item.en.replace(/'/g, "\\'");
+                    return `
+                        <div id="${cardId}" onclick="speakText('${escapedEn}', null, false, '${cardId}')" class="sentence-box clickable-phrase ${item.bg} border-2 rounded-2xl p-4 shadow-sm flex flex-col justify-between gap-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <span dir="rtl" class="text-xs font-extrabold bg-white/85 text-slate-900 px-2.5 py-0.5 rounded-full">${item.badge}</span>
+                                <span class="w-8 h-8 rounded-full bg-white/90 text-slate-800 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-volume-high text-xs"></i>
+                                </span>
+                            </div>
+                            <p class="sentence-text en-text text-lg sm:text-xl font-extrabold text-slate-950 mt-1">${item.en}</p>
+                            <p dir="rtl" class="text-xs sm:text-sm font-bold text-slate-900/90">${item.ar}</p>
+                        </div>
+                    `;
+                }).join('');
+
+                if (btnEl) {
+                    speakSequence(items.map(i => i.en));
+                }
+            } catch (err) {
+                console.error('Error in setBuilderGroup:', err);
+            }
+        }
+
+        // --- بيانات الاختبار التفاعلي (Grammar Quiz) ---
+        const quizBank = [
+            {
+                qEn: "A seahorse is ______ than a dolphin.",
+                fullEn: "A seahorse is cuter than a dolphin.",
+                qAr: "حصان البحر ______ من الدلفين.",
+                options: ["cute", "cuter", "the cutest"],
+                answer: "cuter"
+            },
+            {
+                qEn: "A baby seal is ______.",
+                fullEn: "A baby seal is the cutest.",
+                qAr: "صغير الفقمة هو ______.",
+                options: ["cute", "cuter", "the cutest"],
+                answer: "the cutest"
+            },
+            {
+                qEn: "Sharks are ______ than whales.",
+                fullEn: "Sharks are faster than whales.",
+                qAr: "أسماك القرش ______ من الحيتان.",
+                options: ["fast", "faster", "the fastest"],
+                answer: "faster"
+            },
+            {
+                qEn: "Dolphins are ______.",
+                fullEn: "Dolphins are the fastest.",
+                qAr: "الدلافين هي ______.",
+                options: ["fast", "faster", "the fastest"],
+                answer: "the fastest"
+            },
+            {
+                qEn: "A whale is ______ than a walrus.",
+                fullEn: "A whale is bigger than a walrus.",
+                qAr: "الحوت ______ من فظ البحر.",
+                options: ["big", "bigger", "the biggest"],
+                answer: "bigger"
+            },
+            {
+                qEn: "Sharks are ______ than seals.",
+                fullEn: "Sharks are scarier than seals.",
+                qAr: "أسماك القرش ______ من الفقمات.",
+                options: ["scary", "scarier", "the scariest"],
+                answer: "scarier"
+            }
+        ];
+
+        let currentQuizIdx = 0;
+        let quizScore = 0;
+        let isQuizTransitioning = false;
+
+        /**
+         * يعرض السؤال الحالي وخيارات الإجابة في اختبار القواعد
+         */
+        function renderQuizQuestion() {
+            try {
+                const item = quizBank[currentQuizIdx];
+                const qEnEl = document.getElementById('quiz-question-en');
+                const qArEl = document.getElementById('quiz-question-ar');
+                const optsEl = document.getElementById('quiz-options');
+                const feedbackEl = document.getElementById('quiz-feedback');
+
+                if (qEnEl) qEnEl.textContent = item.qEn;
+                if (qArEl) qArEl.textContent = item.qAr;
+                if (feedbackEl) feedbackEl.classList.add('hidden');
+
+                if (optsEl) {
+                    optsEl.innerHTML = '';
+                    item.options.forEach(opt => {
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        btn.className = 'en-text bg-white hover:bg-amber-50 border-2 border-slate-200 hover:border-amber-400 text-slate-800 font-extrabold text-lg py-3 px-4 rounded-2xl shadow-sm transition cursor-pointer';
+                        btn.textContent = opt;
+                        btn.onclick = () => handleQuizAnswer(opt, btn);
+                        optsEl.appendChild(btn);
+                    });
+                }
+            } catch (err) {
+                console.error('Error rendering quiz question:', err);
+            }
+        }
+
+        function speakQuizQuestion() {
+            const item = quizBank[currentQuizIdx];
+            if (item) {
+                speakText(item.qEn.replace('______', 'blank'));
+            }
+        }
+
+        /**
+         * يتحقق من إجابة المتعلم ويعرض التغذية الراجعة الصوتية والبصرية
+         */
+        async function handleQuizAnswer(selectedOpt, btnEl) {
+            if (isQuizTransitioning) return;
+            const item = quizBank[currentQuizIdx];
+            const feedbackEl = document.getElementById('quiz-feedback');
+            if (!item || !feedbackEl) return;
+
+            feedbackEl.classList.remove('hidden', 'bg-emerald-100', 'text-emerald-800', 'border-emerald-300', 'bg-rose-100', 'text-rose-800', 'border-rose-300');
+            btnEl.classList.remove('shake');
+
+            if (selectedOpt === item.answer) {
+                stopAudio();
+                isQuizTransitioning = true;
+                const mySession = speechSessionCounter;
+
+                quizScore += 10;
+                const scoreEl = document.getElementById('quiz-score');
+                if (scoreEl) scoreEl.textContent = quizScore;
+
+                const qEnEl = document.getElementById('quiz-question-en');
+                if (qEnEl) qEnEl.textContent = item.fullEn;
+
+                feedbackEl.textContent = `رائع! إجابة صحيحة: ${item.fullEn}`;
+                feedbackEl.classList.add('bg-emerald-100', 'text-emerald-800', 'border', 'border-emerald-300');
+                btnEl.classList.add('border-emerald-500', 'bg-emerald-50', 'ring-4', 'ring-emerald-300');
+                showToast(`أحسنت! +10 نقاط`);
+
+                try {
+                    await speakText(`Great job! ${item.fullEn}`, null, true);
+                    if (mySession !== speechSessionCounter) return;
+
+                    await new Promise(res => {
+                        const timer = setTimeout(res, 750);
+                        activeTimeouts.push(timer);
+                    });
+                    if (mySession !== speechSessionCounter) return;
+
+                    currentQuizIdx = (currentQuizIdx + 1) % quizBank.length;
+                    isQuizTransitioning = false;
+                    renderQuizQuestion();
+                } finally {
+                    if (mySession === speechSessionCounter) {
+                        isQuizTransitioning = false;
+                    }
+                }
+            } else {
+                btnEl.classList.add('shake');
+                feedbackEl.textContent = `حاول مرة أخرى! تذكر قاعدة المقارنة والتفضيل.`;
+                feedbackEl.classList.add('bg-rose-100', 'text-rose-800', 'border', 'border-rose-300');
+                speakText(`Try again! ${selectedOpt}`);
+            }
+        }
+
+        // ==========================================
+        // نظام الصوت التعليمي الهادئ للمعلمة
+        // ==========================================
+        let preferMaleTeacher = false;
+        let isSlowTrainingMode = false;
+        let isSequencePlaying = false;
+        let activeTimeouts = [];
+        let speechSessionCounter = 0;
+
+        function getCurrentSpeechRate() {
+            return isSlowTrainingMode ? 0.65 : 0.76;
+        }
+
+        function showLiveReadingToast(txt) {
+            const toast = document.getElementById('liveReadingToast');
+            const wordEl = document.getElementById('toastWord');
+            const rateEl = document.getElementById('toastRateLabel');
+            if (rateEl) rateEl.innerText = `Calm Educational Voice (${getCurrentSpeechRate()}x):`;
+            if (wordEl) wordEl.innerText = txt;
+            if (toast) {
+                toast.classList.remove('opacity-0', 'translate-y-8');
+                toast.classList.add('opacity-100', 'translate-y-0');
+            }
+        }
+
+        function hideLiveReadingToast() {
+            const toast = document.getElementById('liveReadingToast');
+            if (toast) {
+                toast.classList.add('opacity-0', 'translate-y-8');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }
+        }
+
+        function toggleSpeechSpeed() {
+            isSlowTrainingMode = !isSlowTrainingMode;
+            const speedLabel = document.getElementById('speed-label');
+            if (speedLabel) {
+                speedLabel.textContent = isSlowTrainingMode ? "بطيء جداً (0.65x)" : "هادئ (0.76x)";
+            }
+            showToast(isSlowTrainingMode ? "تم تفعيل النطق البطيء جداً للتدريب!" : "تم تفعيل الصوت التعليمي الهادئ (0.76x)!");
+        }
+
+        function changeTeacherVoice(voiceMode) {
+            preferMaleTeacher = (voiceMode === 'calm-male');
+            stopAudio();
+            speakText("Hello! Let's read calmly together.");
+            showToast(preferMaleTeacher ? "تم تفعيل صوت المعلم الهادئ" : "تم تفعيل صوت المعلمة الهادئة");
+        }
+
+        function findCalmEducationalVoice(voicesList, preferMale = false) {
+            if (!voicesList || voicesList.length === 0) return null;
+            const enVoices = voicesList.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+            const pool = enVoices.length > 0 ? enVoices : voicesList;
+
+            const femalePriority = [
+                'emma online (natural)',
+                'ava online (natural)',
+                'jenny online (natural)',
+                'aria online (natural)',
+                'michelle online (natural)',
+                'ana online (natural)',
+                'clara online (natural)',
+                'sonia online (natural)',
+                'google uk english female',
+                'google us english',
+                'samantha',
+                'karen',
+                'moira',
+                'tessa'
+            ];
+
+            const malePriority = [
+                'william multilingual',
+                'william online (natural)',
+                'andrew online (natural)',
+                'liam online (natural)',
+                'ryan online (natural)',
+                'daniel',
+                'david',
+                'mark'
+            ];
+
+            const listToCheck = preferMale ? [...malePriority, ...femalePriority] : [...femalePriority, ...malePriority];
+            for (const key of listToCheck) {
+                const match = pool.find(v => v.name.toLowerCase().includes(key));
+                if (match) return match;
+            }
+            return pool[0] || null;
+        }
+
+        function setSpeakingUI(isSpeaking) {
+            const pulse = document.getElementById('teacher-pulse');
+            const stopBtn = document.getElementById('stop-audio-btn');
+
+            if (isSpeaking) {
+                if (pulse) pulse.classList.remove('hidden');
+                if (stopBtn) stopBtn.classList.remove('hidden');
+            } else {
+                if (pulse) pulse.classList.add('hidden');
+                if (stopBtn) stopBtn.classList.add('hidden');
+            }
+        }
+
+        function clearHighlights() {
+            document.querySelectorAll('.active-reading-box').forEach(el => {
+                el.classList.remove('active-reading-box');
+            });
+            document.querySelectorAll('.active-reading-text').forEach(el => {
+                el.classList.remove('active-reading-text');
+            });
+        }
+
+        function highlightCardById(cardId) {
+            clearHighlights();
+            if (!cardId) return;
+            const el = document.getElementById(cardId);
+            if (!el) return;
+            el.classList.add('active-reading-box');
+            const innerText = el.querySelector('.sentence-text');
+            if (innerText) innerText.classList.add('active-reading-text');
+            el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function highlightSentence(text) {
+            clearHighlights();
+            if (!text) return;
+
+            const normalizedTarget = text.trim().replace(/\s+/g, ' ');
+            const speakElements = document.querySelectorAll('[data-speak]');
+
+            for (const el of speakElements) {
+                const attrText = (el.getAttribute('data-speak') || '').trim().replace(/\s+/g, ' ');
+                if (attrText === normalizedTarget) {
+                    if (el.classList.contains('sentence-box')) {
+                        el.classList.add('active-reading-box');
+                        const innerText = el.querySelector('.sentence-text');
+                        if (innerText) innerText.classList.add('active-reading-text');
+                    } else {
+                        el.classList.add('active-reading-text');
+                    }
+                    el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    break;
+                }
+            }
+        }
+
+        function stopAudio() {
+            isSequencePlaying = false;
+            isQuizTransitioning = false;
+            speechSessionCounter++;
+            activeTimeouts.forEach(t => {
+                clearTimeout(t);
+                clearInterval(t);
+            });
+            activeTimeouts = [];
+
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.cancel();
+                } catch (e) {}
+            }
+            clearHighlights();
+            hideLiveReadingToast();
+            setSpeakingUI(false);
+        }
+
+        /**
+         * ينطق نصاً إنجليزياً بصوت المعلمة/المعلم الهادئ مع تظليل العنصر النشط
+         */
+        function speakText(text, btnElement = null, keepSequenceState = false, highlightCardId = null) {
+            return new Promise((resolve) => {
+                try {
+                    if (!keepSequenceState) {
+                        stopAudio();
+                    }
+
+                    const mySession = speechSessionCounter;
+                    const rate = getCurrentSpeechRate();
+                    const pitch = preferMaleTeacher ? 0.94 : 1.04;
+
+                    if (highlightCardId) {
+                        highlightCardById(highlightCardId);
+                    } else {
+                        highlightSentence(text);
+                    }
+                    showLiveReadingToast(text);
+                    setSpeakingUI(true);
+
+                    let finished = false;
+                    let safetyTimer = null;
+                    const finishOnce = () => {
+                        if (finished) return;
+                        finished = true;
+                        if (safetyTimer) clearTimeout(safetyTimer);
+                        if (!keepSequenceState && mySession === speechSessionCounter) {
+                            clearHighlights();
+                            hideLiveReadingToast();
+                            setSpeakingUI(false);
+                        }
+                        resolve();
+                    };
+
+                    const words = text.trim().split(/\s+/).filter(Boolean).length;
+                    const safetyMs = Math.max(2200, Math.round((words / rate) * 750) + 1800);
+                    safetyTimer = setTimeout(finishOnce, safetyMs);
+                    activeTimeouts.push(safetyTimer);
+
+                    if (!('speechSynthesis' in window)) {
+                        return;
+                    }
+
+                    const startTimer = setTimeout(() => {
+                        if (mySession !== speechSessionCounter || finished) return;
+                        try {
+                            const voices = window.speechSynthesis.getVoices();
+                            const chosenVoice = findCalmEducationalVoice(voices, preferMaleTeacher);
+
+                            const utterance = new SpeechSynthesisUtterance(text);
+                            window.activeUtteranceRef = utterance;
+                            if (chosenVoice) {
+                                utterance.voice = chosenVoice;
+                                utterance.lang = chosenVoice.lang || 'en-US';
+                            } else {
+                                utterance.lang = 'en-US';
+                            }
+                            utterance.rate = rate;
+                            utterance.pitch = pitch;
+                            utterance.volume = 1.0;
+
+                            utterance.onend = finishOnce;
+                            utterance.onerror = (err) => {
+                                if (err && (err.error === 'canceled' || err.error === 'interrupted')) return;
+                                finishOnce();
+                            };
+
+                            window.speechSynthesis.speak(utterance);
+                        } catch (e) {
+                            finishOnce();
+                        }
+                    }, 50);
+                    activeTimeouts.push(startTimer);
+                } catch (err) {
+                    resolve();
+                }
+            });
+        }
+
+        // نطق صف واحد من جدول المقارنة مع وقفة قصيرة بين الكلمات الثلاث
+        async function speakRowWithPauses(words, rowId) {
+            stopAudio();
+            isSequencePlaying = true;
+            const mySession = speechSessionCounter;
+
+            try {
+                for (let i = 0; i < words.length; i++) {
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    await speakText(words[i], null, true, rowId);
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    if (i < words.length - 1) {
+                        await new Promise(res => {
+                            const t = setTimeout(res, 450);
+                            activeTimeouts.push(t);
+                        });
+                    }
+                }
+            } finally {
+                if (mySession === speechSessionCounter) {
+                    isSequencePlaying = false;
+                    clearHighlights();
+                    hideLiveReadingToast();
+                    setSpeakingUI(false);
+                }
+            }
+        }
+
+        // قراءة جدول القواعد كاملاً صفاً بصف
+        async function playAllGrammarRows() {
+            stopAudio();
+            isSequencePlaying = true;
+            const mySession = speechSessionCounter;
+
+            try {
+                for (let r = 0; r < grammarRows.length; r++) {
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    const row = grammarRows[r];
+                    for (let w = 0; w < row.words.length; w++) {
+                        if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                        await speakText(row.words[w], null, true, row.rowId);
+                        if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                        if (w < row.words.length - 1) {
+                            await new Promise(res => {
+                                const t = setTimeout(res, 400);
+                                activeTimeouts.push(t);
+                            });
+                        }
+                    }
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    if (r < grammarRows.length - 1) {
+                        await new Promise(res => {
+                            const t = setTimeout(res, 650);
+                            activeTimeouts.push(t);
+                        });
+                    }
+                }
+            } finally {
+                if (mySession === speechSessionCounter) {
+                    isSequencePlaying = false;
+                    clearHighlights();
+                    hideLiveReadingToast();
+                    setSpeakingUI(false);
+                }
+            }
+        }
+
+        // قراءة مقطع محدد من الأنشودة
+        async function playChantLines(linesList) {
+            stopAudio();
+            isSequencePlaying = true;
+            const mySession = speechSessionCounter;
+
+            try {
+                for (let i = 0; i < linesList.length; i++) {
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    const item = linesList[i];
+                    await speakText(item.text, null, true, item.lineId);
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    if (i < linesList.length - 1) {
+                        await new Promise(res => {
+                            const t = setTimeout(res, 450);
+                            activeTimeouts.push(t);
+                        });
+                    }
+                }
+            } finally {
+                if (mySession === speechSessionCounter) {
+                    isSequencePlaying = false;
+                    clearHighlights();
+                    hideLiveReadingToast();
+                    setSpeakingUI(false);
+                }
+            }
+        }
+
+        function playChantStanza1() {
+            playChantLines(chantStanza1);
+        }
+
+        function playChantStanza2() {
+            playChantLines(chantStanza2);
+        }
+
+        function playFullChant() {
+            playChantLines([...chantStanza1, ...chantStanza2]);
+        }
+
+        async function speakSequence(sentences) {
+            stopAudio();
+            isSequencePlaying = true;
+            const mySession = speechSessionCounter;
+
+            try {
+                for (let i = 0; i < sentences.length; i++) {
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+
+                    await speakText(sentences[i], null, true);
+
+                    if (!isSequencePlaying || mySession !== speechSessionCounter) break;
+                    if (i < sentences.length - 1) {
+                        await new Promise(res => {
+                            const pauseTimer = setTimeout(res, 420);
+                            activeTimeouts.push(pauseTimer);
+                        });
+                    }
+                }
+            } finally {
+                if (mySession === speechSessionCounter) {
+                    isSequencePlaying = false;
+                    clearHighlights();
+                    hideLiveReadingToast();
+                    setSpeakingUI(false);
+                }
+            }
+        }
+
+        let toastTimer = null;
+        function showToast(message) {
+            const toast = document.getElementById('toast-message');
+            const toastText = document.getElementById('toast-text');
+            if (!toast || !toastText) return;
+
+            toastText.textContent = message;
+            toast.classList.remove('hidden');
+
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        window.onload = function () {
+            setBuilderGroup('cute', null);
+            renderQuizQuestion();
+            if ('speechSynthesis' in window) {
+                try {
+                    window.speechSynthesis.getVoices();
+                    window.speechSynthesis.onvoiceschanged = () => {
+                        window.speechSynthesis.getVoices();
+                    };
+                } catch (e) {}
+            }
+        };
+    </script>
+</body>
+</html>
